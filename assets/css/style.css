@@ -1,7 +1,19 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
 #navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 20px 30px;
 }
 
 .navbar-links {
@@ -14,4 +26,14 @@ button {
   border: none;
   padding: 10px;
   background-color: aquamarine;
+}
+
+#hero {
+  display: grid;
+  grid-template-columns: 35% 60%;
+  gap: 5%;
+}
+
+img {
+  width: 100%;
 }
